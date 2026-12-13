@@ -27,6 +27,8 @@ Open [http://localhost:3000](http://localhost:3000). Enter weight in kilograms a
 
 The project was initialized with `npm init -y`. Express is listed in `package.json`, and `package-lock.json` records the exact dependencies. `npm start` runs `index.js`, which listens on port `3000` by default. `GET /` serves the calculator form from `index.html`.
 
+![Terminal showing the Express installation and the server listening on port 3000](screenshots/01-express-setup.png)
+
 ![Calculator form served by GET /](screenshots/01-project-and-form.png)
 
 ### 2. POST request and BMI calculation
