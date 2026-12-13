@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <main class="calculator">
+    <section class="form-panel">
+      <h1>BMI<br class="title-break"> Calculator</h1>
+      <p class="intro">Enter your weight and height to calculate your body mass index.</p>
+
+      <form action="/calculate-bmi" method="post">
+        <div class="fields">
+          <div>
+            <label for="weight">Weight <span>(kg)</span></label>
+            <input id="weight" name="weight" type="number" inputmode="decimal"
+                   min="0" step="any" placeholder="70" value="__WEIGHT__" required>
+          </div>
+          <div>
+            <label for="height">Height <span>(m)</span></label>
+            <input id="height" name="height" type="number" inputmode="decimal"
+                   min="0" step="any" placeholder="1.75" value="__HEIGHT__" required>
+          </div>
+        </div>
+        <button type="submit">Calculate BMI <span aria-hidden="true">→</span></button>
+      </form>
+
+      __FEEDBACK__
+    </section>
+
+    <aside class="guide" aria-labelledby="ranges-title">
+      <h2 id="ranges-title">BMI ranges</h2>
+      <dl class="ranges">
+        <div class="underweight"><dt>Underweight</dt><dd>&lt; 18.5</dd></div>
+        <div class="normal"><dt>Normal weight</dt><dd>18.5 – &lt; 25</dd></div>
+        <div class="overweight"><dt>Overweight</dt><dd>25 – &lt; 30</dd></div>
+        <div class="obese"><dt>Obese</dt><dd>≥ 30</dd></div>
+      </dl>
+    </aside>
+  </main>
+</body>
+</html>
